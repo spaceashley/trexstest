@@ -2674,10 +2674,10 @@ input, select, textarea {
 /* Banner */
 
 	#banner {
-		background-image: url("../../images/TRExS_Logo_TREXbg_blacktext (1).png");
+		background-image: url("../../images/TRExSbanner.png");
 		background-position: center center;
 		background-size: cover;
-		height: 30em;
+		height: 28em;
 		text-align: center;
 		position: relative;
 	}
